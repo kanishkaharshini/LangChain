@@ -1,45 +1,17 @@
-# 🦜 LangChain Journey
+# LangChain basics
 
-My hands-on journey learning and building with LangChain, LangGraph,
-and LangSmith.
+My first notebook with LangChain and Google Gemini, following LangChain's
+[foundations course](https://github.com/langchain-ai/lca-lc-foundations).
 
-This repository documents my progress from basic LLM interactions
-to tools, agents, workflows, memory, structured outputs, and
-production-oriented AI applications.
+## What it covers
 
----
+- Setting up the course environment in Google Colab
+- Calling Gemini through LangChain
+- System, human and AI messages
+- Streaming a response
+- Structured output with Pydantic
 
-## 🎯 Goal
+## Run it
 
-The goal of this repository is to understand how modern LLM
-applications are built using the LangChain ecosystem.
-
-I'm learning by following the official LangChain courses,
-building examples, experimenting with different models, and
-turning concepts into working applications.
-
----
-
-## 🛠️ Technologies
-
-- Python
-- LangChain
-- LangGraph
-- LangSmith
-- Google Gemini
-- Tavily
-- Jupyter / Google Colab
-- uv
-- Git & GitHub
-
----
-
-## 🧪 Experiments
-
-This repository contains small experiments for understanding
-individual LangChain concepts.
-
-Each experiment focuses on one idea rather than hiding everything
-inside a large application.
-
----
+Open `LangChain.ipynb` in Google Colab and add `GOOGLE_API_KEY`, `TAVILY_API_KEY`
+and `LANGSMITH_API_KEY` to Colab Secrets.
